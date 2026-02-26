@@ -1,0 +1,2 @@
+[26-02-2026 10:45:41] INVALID LINE: "Bad Book:Author:12345:2" - InvalidISBNException: ISBN must be 13 digits
+[26-02-2026 10:49:36] INVALID LINE: "Bad Book:Author:9781234567890:0" - MalformedBookEntryException: Copies must be positive
